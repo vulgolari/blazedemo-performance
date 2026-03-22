@@ -1,4 +1,4 @@
-# 🚀 BlazeDemo – Teste de Performance com Apache JMeter
+# BlazeDemo – Teste de Performance com Apache JMeter
 
 > **Cenário:** Compra de passagem aérea no site [blazedemo.com](https://www.blazedemo.com)  
 > **Ferramenta:** Apache JMeter 5.6.3  
@@ -6,7 +6,7 @@
 
 ---
 
-## 📁 Estrutura do Projeto
+## Estrutura do Projeto
 
 ```
 blazedemo-performance/
@@ -23,7 +23,7 @@ blazedemo-performance/
 
 ---
 
-## 🎯 Fluxo do Cenário Testado
+## Fluxo do Cenário Testado
 
 O script cobre o fluxo completo de compra de passagem aérea em **3 etapas**:
 
@@ -37,7 +37,7 @@ O script cobre o fluxo completo de compra de passagem aérea em **3 etapas**:
 
 ---
 
-## ⚙️ Pré-requisitos
+## Pré-requisitos
 
 | Requisito | Versão Recomendada |
 |---|---|
@@ -61,7 +61,7 @@ jmeter --version
 
 ---
 
-## ▶️ Instruções de Execução
+## Instruções de Execução
 
 ### 1. Clone o repositório
 
@@ -116,13 +116,13 @@ jmeter -n -t jmeter/spike_test.jmx \
 jmeter -g reports/load_test_results.jtl -o reports/load_test_html_novo/
 ```
 
-> 💡 **Dica:** O relatório HTML interativo é gerado automaticamente em `reports/load_test_TIMESTAMP/index.html`. Abra no navegador para visualização completa.
+> **Dica:** O relatório HTML interativo é gerado automaticamente em `reports/load_test_TIMESTAMP/index.html`. Abra no navegador para visualização completa.
 
 ---
 
-## 🧪 Desenho dos Testes
+## Desenho dos Testes
 
-### 📊 Teste de Carga (Load Test)
+### Teste de Carga (Load Test)
 
 **Objetivo:** Validar o critério de aceitação em carga sustentada.
 
@@ -144,7 +144,7 @@ Fórmula: Threads = TPS_alvo × avg_response_time_s × requisições_por_iteraç
 
 ---
 
-### ⚡ Teste de Pico (Spike Test)
+### Teste de Pico (Spike Test)
 
 **Objetivo:** Verificar o comportamento do sistema sob carga repentina e sua capacidade de recuperação.
 
@@ -158,7 +158,7 @@ Fórmula: Threads = TPS_alvo × avg_response_time_s × requisições_por_iteraç
 
 ---
 
-## 📈 Relatório de Execução dos Testes
+## Relatório de Execução dos Testes
 
 > **Ambiente de Execução:**  
 > - Data: 22/03/2026  
@@ -167,7 +167,7 @@ Fórmula: Threads = TPS_alvo × avg_response_time_s × requisições_por_iteraç
 
 ---
 
-### 🔵 Teste de Carga — Resultados
+### Teste de Carga — Resultados
 
 #### Resumo Geral
 
@@ -205,7 +205,7 @@ Req/s
 
 ---
 
-### ⚡ Teste de Pico — Resultados
+### Teste de Pico — Resultados
 
 #### Resumo por Fase
 
@@ -236,7 +236,7 @@ P90 (ms)
 
 ---
 
-## ✅ Análise do Critério de Aceitação
+## Análise do Critério de Aceitação
 
 ### Critério: 250 req/s com P90 < 2.000 ms
 
@@ -248,9 +248,9 @@ P90 (ms)
 
 ---
 
-## 🔍 Análise Detalhada e Conclusão
+## Análise Detalhada e Conclusão
 
-### Teste de Carga — APROVADO ✅
+### Teste de Carga — APROVADO 
 
 O teste de carga apresentou resultados **dentro do critério de aceitação**:
 
@@ -262,7 +262,7 @@ O teste de carga apresentou resultados **dentro do critério de aceitação**:
 
 ---
 
-### Teste de Pico — REPROVADO ❌
+### Teste de Pico — REPROVADO 
 
 O teste de pico **violou o critério de aceitação** durante a fase de pico:
 
@@ -274,7 +274,7 @@ O teste de pico **violou o critério de aceitação** durante a fase de pico:
 
 ---
 
-## 💡 Observações e Recomendações
+## Observações e Recomendações
 
 ### Por que o critério de carga foi aprovado por margem pequena?
 
@@ -290,7 +290,7 @@ O P90 de 1.927 ms está muito próximo do limite de 2.000 ms. Isso indica que o 
 
 ---
 
-## 🛠️ Configurações Avançadas
+## Configurações Avançadas
 
 ### Ajustar parâmetros via linha de comando
 
@@ -317,17 +317,10 @@ ulimit -n 65536
 
 ---
 
-## 📌 Versões e Compatibilidade
+## Versões e Compatibilidade
 
 | Componente | Versão |
 |---|---|
 | Apache JMeter | 5.6.3 |
 | Java | 11+ (testado com OpenJDK 21) |
 | Sistema | Linux Ubuntu 24.04, macOS 14+, Windows 11 |
-
----
-
-## 👤 Autor
-
-Teste técnico de performance desenvolvido para avaliação de habilidades em QA/Performance Engineering.  
-**Data:** Março de 2026
