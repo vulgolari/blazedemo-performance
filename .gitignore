@@ -1,0 +1,18 @@
+# JMeter generated files
+reports/*/
+*.jtl
+*.log
+
+# JMeter temp files
+jmeter.log
+jmeter-server.log
+*.jmx.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.iml
